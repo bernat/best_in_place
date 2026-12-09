@@ -4,7 +4,6 @@ source 'https://rubygems.org'
 gemspec
 source 'https://rails-assets.org' do
   gem 'rails-assets-jquery', '1.11.1'
-  gem 'rails-assets-jquery-ui', '1.10.4'
 end
 gem 'rdiscount'
 gem 'rspec-rails'

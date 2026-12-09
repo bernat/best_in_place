@@ -22,19 +22,12 @@ Just begin including the gem in your Gemfile:
     gem 'best_in_place', '~> 4.0'
 
 After that, specify the use of the jquery and best in place
-javascripts in your application.js, and optionally specify jquery-ui if
-you want to use jQuery UI datepickers:
+javascripts in your application.js:
 
 ```javascript
 //= require jquery
 //= require best_in_place
-
-//= require jquery-ui
-//= require best_in_place.jquery-ui
 ```
-
-If you want to use jQuery UI datepickers, you should also install and
-load your preferred jquery-ui CSS file and associated assets.
 
 Then, just add a binding to prepare all best in place fields when the document is ready:
 
@@ -53,7 +46,6 @@ You are done!
 - Compatible with **textarea**
 - Compatible with **select** dropdown with custom collections
 - Compatible with custom boolean values (same usage of **checkboxes**)
-- Compatible with **jQuery UI Datepickers**
 - Sanitize HTML and trim spaces of user's input on user's choice
 - Displays server-side **validation** errors
 - Allows external activator
@@ -197,12 +189,7 @@ t(:'best_in_place.no', default: 'No')
 <%= best_in_place @user, :birth_date, :as => :date %>
 ```
 
-With the :date type the input field will be initialized as a datepicker input.
-In order to provide custom options to the datepicker initialization you must
-prepare a `$.datepicker.setDefaults` call with the preferences of your choice.
-
-More information about datepicker and setting defaults can be found
-[here](http://docs.jquery.com/UI/Datepicker/$.datepicker.setDefaults)
+With the :date type the input field will be initialized as a HTML5 native date field.
 
 ## Controller response with respond_with_bip
 
